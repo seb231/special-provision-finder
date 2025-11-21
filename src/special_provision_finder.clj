@@ -96,6 +96,6 @@
                                 (true? (:resourced-provision? %)))
                             (#{"850" "936"} (:la-code %))))
       (tc/select-columns [:urn :establishment-name :la-name :sen-provision-types-vec :postcode])
-      (tc/write-csv! "/home/seb/Downloads/hants-surrey-srps.csv"))
+      (tc/write-csv! "./hants-surrey-srps.csv"))
 
   )
