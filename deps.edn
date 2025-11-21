@@ -1,0 +1,13 @@
+{:paths ["src" "resources" "notebooks"]
+ :deps  {org.clojure/clojure                       {:mvn/version "1.11.1"}
+         io.github.MastodonC/witan.gias            {:git/sha "bef284d51dae8d743cd7cf180240b42acbb81a9c"}
+         techascent/tech.ml.dataset                {:mvn/version "7.029"}
+         scicloj/tablecloth                        {:mvn/version "7.029.2"}}
+ :aliases
+ {:jdk-17
+  {:jvm-opts ["-XX:-OmitStackTraceInFastThrow"
+              "-Xlog:gc*:gc.log"
+              "-XX:+UseZGC"
+              "-Xmx32g"
+              "--add-modules" "jdk.incubator.foreign,jdk.incubator.vector"
+              "--enable-native-access=ALL-UNNAMED"]}}}
